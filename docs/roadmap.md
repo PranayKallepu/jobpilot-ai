@@ -7,10 +7,10 @@ This roadmap outlines the milestones and tasks to build JobPilot AI incrementall
 - [x] Task 2: Configure UI theme and global layout styling (ShadCN style defaults)
 
 ## Phase 2: Job Tracker (Core CRUD & Filters)
-- [ ] Task 3: Create Job Application server actions & API endpoints
-- [ ] Task 4: Create Job Application creation and edit form UI
-- [ ] Task 5: Build Job Applications dashboard showing searchable, filterable, and sorted lists of job applications
-- [ ] Task 6: Implement detailed application view with status/notes updates
+- [x] Task 3: Create Job Application server actions & API endpoints
+- [x] Task 4: Create Job Application creation and edit form UI
+- [x] Task 5: Build Job Applications dashboard showing searchable, filterable, and sorted lists of job applications
+- [x] Task 6: Implement detailed application view with status/notes updates
 
 ## Phase 3: AI Resume Analyzer
 - [ ] Task 7: Integrate Gemini API helper service for ATS analysis
