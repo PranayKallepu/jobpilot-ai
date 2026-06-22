@@ -267,7 +267,7 @@ export default function DashboardContent({
                       <Calendar className="h-4 w-4 text-muted-foreground" />
                       <span>
                         Applied:{" "}
-                        {new Date(app.createdAt).toLocaleDateString(undefined, {
+                        {new Date(app.createdAt).toLocaleDateString("en-US", {
                           month: "short",
                           day: "numeric",
                           year: "numeric",

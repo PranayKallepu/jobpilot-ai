@@ -149,7 +149,11 @@ export default function ApplicationDetails({ application }: ApplicationDetailsPr
                 <span className="h-1.5 w-1.5 rounded-full bg-border" />
                 <span className="flex items-center gap-1">
                   <Calendar className="h-4 w-4" />
-                  Applied: {new Date(application.createdAt).toLocaleDateString()}
+                  Applied: {new Date(application.createdAt).toLocaleDateString("en-US", {
+                    month: "short",
+                    day: "numeric",
+                    year: "numeric",
+                  })}
                 </span>
               </div>
             </div>
