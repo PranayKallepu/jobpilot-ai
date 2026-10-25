@@ -13,9 +13,9 @@ This roadmap outlines the milestones and tasks to build JobPilot AI incrementall
 - [x] Task 6: Implement detailed application view with status/notes updates
 
 ## Phase 3: AI Resume Analyzer
-- [ ] Task 7: Integrate Gemini API helper service for ATS analysis
-- [ ] Task 8: Build Resume Upload (.tex) and Job Description entry section
-- [ ] Task 9: Design and build ATS Analysis Report display UI (ATS Score, skills matching, feedback)
+- [x] Task 7: Integrate Gemini API helper service for ATS analysis
+- [x] Task 8: Build Resume Upload (.tex) and Job Description entry section
+- [x] Task 9: Design and build ATS Analysis Report display UI (ATS Score, skills matching, feedback)
 
 ## Phase 4: AI Resume Tailoring
 - [ ] Task 10: Implement Gemini resume tailoring prompt service (preserving LaTeX structure)
